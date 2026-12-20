@@ -7,7 +7,7 @@ Link: [ Watch Project](https://github.com/amrtikattel/LED-Arduino-Based-Watch-Pr
 ## Project 2: Cybersecurity Homelab
 Developed a personal cybersecurity homelab to explore networking, system administration, and cybersecurity concepts in a controlled environment. The lab consists of multiple machines, including an Arch Linux host running a Parrot OS virtual machine, a Debian home server, and a personal laptop.
 
-This project serves as an ongoing environment for practical experimentation, allowing me to strengthen my understanding of cybersecurity tools, Linux systems, and network infrastructure.
+This project served as an environment for practical experimentation, allowing me to strengthen my understanding of cybersecurity tools, Linux systems, and network infrastructure.
 
 Link: [ Home Lab Project](https://github.com/amrtikattel/Cybersecurity-Home-Lab)
 ## Project 3: Honors College 302 Poster
