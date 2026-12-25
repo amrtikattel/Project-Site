@@ -5,7 +5,7 @@ permalink: /research/
 ---
 
 # Research and Consulting
-
+---
 ## Artificial Intelligence in Space-Based Navigation
 
 As part of my coursework at George Mason University's Honors College, I conducted independent research into the applications of artificial intelligence in space-based navigation.
