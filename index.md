@@ -1,7 +1,7 @@
 ## Project 1: LED Arduino Based Watch
 Designed and prototyped an Arduino-based LED watch with the goal of developing a functional, wearable timekeeping device. This project provided hands-on experience in circuit design, PCB development, breadboard prototyping, microcontroller integration, and soldering. It also allowed me to explore the challenges of integrating electronic components into a compact wearable device.
 
-![Watch](/assets/images/watch.jpeg)
+[![Watch](/assets/images/watch.jpeg)](/assets/images/watch.jpeg)
 ---
 Link: [ Watch Project](https://github.com/amrtikattel/LED-Arduino-Based-Watch-Project)
 ## Project 2: Cybersecurity Homelab
@@ -15,7 +15,7 @@ As part of my coursework at George Mason University's Honors College, I conducte
 
 My research explored the intersection of artificial intelligence and space technology, culminating in a research poster presenting my findings. This project strengthened my technical research, analytical, and scientific communication skills.
 ---
-![Honors College Poster(/assets/images/2026-12-19_18-13.png)](2026-12-19_18-13.png)
+[![Honors College Poster](/assets/images/2026-12-19_18-13.png)](/assets/images/2026-12-19_18-13.png)
 ## Project 4: Enterprise AI Adoption Framework for Sabel Systems
 Collaborated with a student consulting team to develop an AI adoption framework and identify potential use cases for Sabel Systems to improve operational efficiency and internal workflows.
 
@@ -23,5 +23,5 @@ Throughout the project, our team conducted industry research, competitive benchm
 
 My primary contributions included benchmarking Sabel Systems' competitors and collaborators and interviewing a company partner to better understand its existing AI workflows. This experience provided insight into enterprise AI adoption, technology consulting, and organizational decision-making.
 
-![Honors College Poster 2(/assets/images/sabel.png)](sabel.png)
+[![Honors College Poster 2](/assets/images/sabel.png)](/assets/images/sabel.png)
 ---
