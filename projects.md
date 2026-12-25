@@ -29,6 +29,7 @@ Link: [Home Lab Project](https://github.com/amrtikattel/Cybersecurity-Home-Lab){
 
 ## Binary FSK Modem Simulation 
 Developed a binary Frequency-Shift Keying (FSK) modem simulation using Python, NumPy, Matplotlib, and Jupyter Notebook. The project involved designing a transmitter that encoded UTF-8 text into 4 kHz and 7 kHz tones at a transmission rate of 50 bits per second. Implemented a dual matched-filter receiver to recover individual bits and reconstruct the original message. To evaluate the system's reliability, I conducted 700 noisy-channel trials, achieving a 97% message recovery rate at a signal-to-noise ratio of 14 dB. This project strengthened my understanding of digital modulation, signal processing, noise analysis, and communication system design.
-
+{% assign fsk_mod = '/assets/images/fskmodulator.png' | relative_url %}
+[![fsk_modulator]({{ fsk_mod}})]({{ fsk_mod}}){:target="_blank" rel="noopener noreferrer"}
 
 ---
