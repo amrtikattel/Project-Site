@@ -1,9 +1,17 @@
 title: Amrit Kattel
-remote_theme: pages-themes/midnight@v0.2.0
-description: Electrical Engineering Student | George Mason University | LinkedIn: [LinkedIn](https://www.linkedin.com/in/YOUR-USERNAME/){:target="_blank" rel="noopener noreferrer"} |Email: amrtikattelwork@gmail.com
+
+description: "Electrical Engineering Student | George Mason University"
+
+linkedin: "https://www.linkedin.com/in/YOUR-USERNAME/"
+email: "amrtikattelwork@gmail.com"
+
 show_downloads: false
-url: "https://amritkattel.github.io"
+
+url: "https://amrtikattel.github.io"
 baseurl: "/Project-Site"
+
+remote_theme: pages-themes/midnight@v0.2.0
+
 plugins:
-- jekyll-remote-theme
-- jekyll-seo-tag
+  - jekyll-remote-theme
+  - jekyll-seo-tag
