@@ -32,4 +32,5 @@ Developed a binary Frequency-Shift Keying (FSK) modem simulation using Python, N
 {% assign fsk_mod = '/assets/images/fskmodulator.png' | relative_url %}
 [![fsk_modulator]({{ fsk_mod}})]({{ fsk_mod}}){:target="_blank" rel="noopener noreferrer"}
 Link: [FSK Mod](https://github.com/amrtikattel/fsk_mod){:target="_blank" rel="noopener noreferrer"}
+
 ---
