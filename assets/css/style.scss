@@ -1,0 +1,14 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Hides the View on GitHub button */
+#header nav li.fork {
+  display: none;
+}
+
+/* Hides the "Project maintained by..." & "Theme by mattgraham" line */
+#title .credits {
+  display: none;
+}
