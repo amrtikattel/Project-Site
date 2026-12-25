@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: portfolio
 title: Engineering Portfolio
 ---
 ## Project 1: LED Arduino Based Watch
