@@ -1,3 +1,7 @@
+---
+layout: default
+title: Engineering Portfolio
+---
 ## Project 1: LED Arduino Based Watch
 Designed and prototyped an Arduino-based LED watch with the goal of developing a functional, wearable timekeeping device. This project provided hands-on experience in circuit design, PCB development, breadboard prototyping, microcontroller integration, and soldering. It also allowed me to explore the challenges of integrating electronic components into a compact wearable device.
 
