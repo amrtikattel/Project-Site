@@ -1,9 +1,9 @@
 title: Amrit Kattel
 remote_theme: pages-themes/midnight@v0.2.0
-plugins:
-- jekyll-remote-theme # add this line to the plugins list if you already have one
-- jekyll-seo-tag
 description: Electrical Engineering Student | George Mason University
 show_downloads: false
 url: "https://amritkattel.github.io"
 baseurl: "/Project-Site"
+plugins:
+- jekyll-remote-theme
+- jekyll-seo-tag
