@@ -1,0 +1,148 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Main website background */
+
+body {
+  background: #0d1117;
+  color: #c9d1d9;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Increase website width */
+
+.wrapper {
+  max-width: 950px;
+}
+
+section {
+  max-width: 950px;
+}
+
+/* Main title */
+
+section #title h1 {
+  font-size: 48px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* Website description */
+
+section #title p {
+  color: #8b949e;
+  font-size: 19px;
+}
+
+/* Section headings */
+
+h2 {
+  color: #58a6ff;
+  font-size: 28px;
+  margin-top: 40px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #30363d;
+}
+
+/* Project titles */
+
+h3 {
+  color: #f0f6fc;
+  font-size: 23px;
+  margin-top: 25px;
+}
+
+h4 {
+  color: #c9d1d9;
+  font-size: 18px;
+}
+
+/* Hyperlinks */
+
+a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #79c0ff;
+  text-decoration: underline;
+}
+
+/* Technology labels */
+
+code {
+  display: inline-block;
+  background: #161b22;
+  color: #79c0ff;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 4px 10px;
+  margin: 3px;
+  font-size: 13px;
+}
+
+/* Project images */
+
+section img {
+  display: block;
+  max-width: 100%;
+  max-height: 500px;
+  width: auto;
+  height: auto;
+  margin: 25px auto;
+  border-radius: 10px;
+  border: 1px solid #30363d;
+}
+
+/* Horizontal dividers */
+
+hr {
+  background: none;
+  border: none;
+  border-top: 1px solid #30363d;
+  margin: 40px 0;
+}
+
+/* Remove default green GitHub banner */
+
+#header {
+  display: none;
+}
+
+/* Remove default theme credits from header */
+
+section #title .credits {
+  display: none;
+}
+
+/* Adjust spacing after removing banner */
+
+section {
+  margin-top: 0;
+  padding-top: 40px;
+}
+
+/* Mobile devices */
+
+@media screen and (max-width: 720px) {
+  section #title h1 {
+    font-size: 34px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  body {
+    font-size: 15px;
+  }
+}
