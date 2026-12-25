@@ -1,0 +1,22 @@
+---
+layout: portfolio
+title: Projects
+permalink: /projects/
+---
+#Hardware
+##LED Arduino Based Watch
+Designed and prototyped an Arduino-based LED watch with the goal of developing a functional, wearable timekeeping device. This project provided hands-on experience in circuit design, PCB development, breadboard prototyping, microcontroller integration, and soldering. It also allowed me to explore the challenges of integrating electronic components into a compact wearable device.
+
+[![Watch](assets/images/watch.jpeg)](assets/images/watch.jpeg){:target="_blank" rel="noopener noreferrer"}
+Link: [Watch Project](https://github.com/amrtikattel/LED-Arduino-Based-Watch-Project){:target="_blank" rel="noopener noreferrer"}
+
+---
+#Software & Networking
+##Cybersecurity Homelab
+Developed a personal cybersecurity homelab to explore networking, system administration, and cybersecurity concepts in a controlled environment. The lab consists of multiple machines, including an Arch Linux host running a Parrot OS virtual machine, a Debian home server, and a personal laptop.
+
+This project served as an environment for practical experimentation, allowing me to strengthen my understanding of cybersecurity tools, Linux systems, and network infrastructure.
+
+Link: [Home Lab Project](https://github.com/amrtikattel/Cybersecurity-Home-Lab){:target="_blank" rel="noopener noreferrer"}
+
+---
